@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joke</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>Joke</header>
+     
+
+      <section>
+        <h2 class="section-title">Random Joke</h2>
+        <div id="randomJoke" class="joke-card qa-card">
+          Click button to load joke
+        </div>
+      </section>
+       <section class="controls">
+        <button id="newJokeBtn" class="btn accent">Get Random Joke</button>
+      </section>
+
+      <section>
+        <h2 class="section-title">Favorite Jokes</h2>
+        <div id="favoritesGrid" class="grid"></div>
+      </section>
+
+      <section>
+        <h2 class="section-title">Manage your own jokes</h2>
+        <div class="crud-form">
+          <h3>Add / Edit Jokes</h3>
+          <input id="jokeTitle" placeholder="Joke Question" />
+          <textarea id="jokeContent" placeholder="Joke Answer"></textarea>
+          <button id="saveJokeBtn" class="btn accent">Save Joke</button>
+        </div>
+
+        <div id="userJokesGrid" class="grid"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

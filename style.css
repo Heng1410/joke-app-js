@@ -1,0 +1,88 @@
+:root {
+  --bg: #313438;
+}
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin: 0;
+}
+header {
+  text-align: center;
+  padding: 20px 0;
+  background: black;
+  color: white;
+}
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+.section-title {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.controls {
+  text-align: center;
+  margin: 20px 0;
+}
+.btn {
+  padding: 10px 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.accent {
+  background: black;
+  color: white
+  ;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+.joke-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+.favorite-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  /* cursor: pointer; */
+  font-size: 18px;
+}
+
+.crud-form {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.edit-btn,
+.delete-btn {
+  cursor: pointer;
+  margin-right: 10px;
+  color: #3867d6;
+}
+
+.qa-card button {
+  margin-top: 10px;
+}
+
+.qa-card p {
+  margin-top: 10px;
+  font-weight: 500;
+}
